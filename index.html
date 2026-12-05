@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Book Tracker</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <main class="tracker">
+        <div class="tracker-layout">
+        <section class="tracker-card" aria-labelledby="tracker-title">
+            <header class="card-header">
+                <div class="icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" role="img">
+                        <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H11v15H6.5A2.5 2.5 0 0 0 4 20.5v-15Zm16 0A2.5 2.5 0 0 0 17.5 3H13v15h4.5A2.5 2.5 0 0 1 20 20.5v-15Z"/>
+                    </svg>
+                </div>
+                <div>
+                    <p class="eyebrow">Your reading list</p>
+                    <h1 id="tracker-title">Personal Book Tracker</h1>
+                </div>
+            </header>
+
+            <h3>Add the Book</h3>
+
+            <form id="bookform">
+                <div class="form-group">
+                    <label for="bookname">Book Title</label>
+                    <input type="text" name="BookTitle" id="bookname" placeholder="Enter the book title">
+                </div>
+
+                <div class="form-group">
+                    <label for="author">Author</label>
+                    <input type="text" name="author" id="author" placeholder="Enter the author name">
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="pages">Pages Read</label>
+                        <input type="number" min="0" name="pages" id="pages" placeholder="0">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="rating">Rating</label>
+                        <input type="number" min="1" max="5" name="Rating" id="rating" placeholder="1-5">
+                    </div>
+                </div>
+
+                <input class="submit-button" type="submit" value="Add Book" id="submit">
+                <input class="submit-button d-none" type="button" value="Update Book" id="update">
+            </form>
+        </section>
+
+        <section class="books-card" aria-labelledby="books-title">
+            <header class="books-header">
+                <!-- <p class="eyebrow">In-memory library</p> -->
+                <h2 id="books-title">My Books</h2>
+            </header>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col">Book Title</th>
+                            <th scope="col">Author</th>
+                            <th scope="col">Pages</th>
+                            <th scope="col">Rating</th>
+                            <th scope="col">Edit</th>
+                            <th scope="col">Delete</th>
+                        </tr>
+                    </thead>
+                    <tbody id="books-list">
+                        <tr>
+                            <!-- <td>Rich Dad Poor Dad</td>
+                            <td>Robert Kiosaki</td>
+                            <td>200</td>
+                            <td>5</td>
+                            <td><button class="btn btn-sm btn-outline-primary" type="button">Edit</button></td>
+                            <td><button class="btn btn-sm btn-outline-danger" type="button">Remove</button></td> -->
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+        </div>
+    </main>
+    <script src="./js/app.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</body>
+</html>
