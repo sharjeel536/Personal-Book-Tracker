@@ -74,6 +74,7 @@ function OnUpdate() {
                     <td>${Updated_Obj.rating}</td>
                     <td><button class="btn btn-sm btn-outline-primary" type="button" onclick="onEdit(this)">Edit</button></td>
                     <td><button class="btn btn-sm btn-outline-danger" type="button"  onclick="onRemove(this)"</button>Remove</td>`;
+    bookform.reset();
 }
 const OnSubmitClick = (eve) => {
     eve.preventDefault();
@@ -121,6 +122,7 @@ function onRemove(ele) {
             icon: "success"
         })
         }
+    bookform.reset();
     });
 }
 
